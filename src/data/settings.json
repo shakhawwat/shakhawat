@@ -1,0 +1,19 @@
+{
+  "siteUrl": "https://shakhawwat.github.io/portfolio/",
+  "siteUrlConfirmed": false,
+  "seoTitle": "Md. Shakhawat Hossain — AI Engineer & Researcher",
+  "seoDescription": "Portfolio of Md. Shakhawat Hossain, an AI Engineer and Researcher building agentic AI, RAG and full-stack AI systems.",
+  "ogImage": "images/profile/og.png",
+  "sourceRepo": "",
+  "resume": {
+    "title": "Curriculum Vitae",
+    "description": "Download or view my latest resume covering projects, research and achievements.",
+    "file": "documents/resume.pdf",
+    "preview": false
+  },
+  "contact": {
+    "headline": "Let's Build Something Intelligent.",
+    "text": "Open to AI engineering opportunities, software development, research collaborations and innovative technology projects."
+  },
+  "sections": { "stats": true }
+}

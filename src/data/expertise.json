@@ -1,0 +1,74 @@
+[
+ {
+  "id": "agentic",
+  "icon": "Bot",
+  "title": "Agentic AI",
+  "description": "Autonomous agents, intelligent workflows, LangGraph and agent orchestration.",
+  "published": true,
+  "order": 1,
+  "group": "Agentic AI and Automation"
+ },
+ {
+  "id": "llm-rag",
+  "icon": "DatabaseZap",
+  "title": "LLM Engineering & RAG",
+  "description": "Large language models, retrieval-augmented generation, embeddings and vector search.",
+  "published": true,
+  "order": 2,
+  "group": "LLM Engineering and RAG"
+ },
+ {
+  "id": "aiml",
+  "icon": "BrainCircuit",
+  "title": "AI & Machine Learning",
+  "description": "Deep learning, transformer architectures and intelligent prediction systems.",
+  "published": true,
+  "order": 3,
+  "group": "NLP, Computer Vision and Multimodal AI"
+ },
+ {
+  "id": "multimodal",
+  "icon": "ScanEye",
+  "title": "Multimodal AI",
+  "description": "Natural language processing, computer vision and multimodal applications.",
+  "published": true,
+  "order": 4,
+  "group": "NLP, Computer Vision and Multimodal AI"
+ },
+ {
+  "id": "backend",
+  "icon": "Server",
+  "title": "Backend Engineering",
+  "description": "REST APIs, database architecture and backend services.",
+  "published": true,
+  "order": 5,
+  "group": "Full-Stack AI Systems and Infrastructure"
+ },
+ {
+  "id": "fullstack",
+  "icon": "Layers",
+  "title": "Full-Stack Engineering",
+  "description": "End-to-end software applications and modern frontend systems.",
+  "published": true,
+  "order": 6,
+  "group": "Full-Stack AI Systems and Infrastructure"
+ },
+ {
+  "id": "infra",
+  "icon": "Container",
+  "title": "AI Infrastructure",
+  "description": "Deployment, containerization, Linux and AI system infrastructure.",
+  "published": true,
+  "order": 7,
+  "group": "Full-Stack AI Systems and Infrastructure"
+ },
+ {
+  "id": "automation",
+  "icon": "Workflow",
+  "title": "Automation & Integrations",
+  "description": "Intelligent workflow automation and third-party API integrations.",
+  "published": true,
+  "order": 8,
+  "group": "Agentic AI and Automation"
+ }
+]

@@ -1,0 +1,72 @@
+{
+  "name": "Md. Shakhawat Hossain",
+  "monogram": "SH.",
+  "title": "AI Engineer & Researcher",
+  "subtitle": "Software Engineer | Agentic AI | Applied AI Research",
+  "location": "Dhaka, Bangladesh",
+  "headline": "Building Intelligent Systems.",
+  "tagline": "Engineering intelligent agents, scalable AI applications and research-driven technologies.",
+  "summary": "AI Engineer experienced in LLMs, Agentic AI, RAG, NLP, Multimodal AI, Computer Vision, REST APIs, and full-stack AI systems, from LangGraph agents and retrieval pipelines to the backends and infrastructure that run them.",
+  "photo": "images/profile/profile.webp",
+  "photoAlt": "Portrait of Md. Shakhawat Hossain",
+  "email": "shakowathhh@gmail.com",
+  "social": {
+    "github": "https://github.com/shakhawwat",
+    "linkedin": "https://bd.linkedin.com/in/md-shakhawat-hossain-ai",
+    "scholar": "https://scholar.google.com/citations?user=NR0zlUsAAAAJ&hl=en",
+    "orcid": "",
+    "researchgate": "",
+    "semanticscholar": "",
+    "scopus": "",
+    "webofscience": "",
+    "huggingface": "",
+    "kaggle": "",
+    "leetcode": "",
+    "codeforces": "",
+    "hackerrank": "",
+    "facebook": "",
+    "instagram": "",
+    "x": "",
+    "medium": ""
+  },
+  "contact": {
+    "phone": "+8801774147700",
+    "whatsapp": "",
+    "showPhone": true,
+    "showWhatsapp": false
+  },
+  "bento": {
+    "biography": "AI engineer and researcher building agentic systems, retrieval pipelines and the backends that run them.",
+    "engineeringFocus": "LangGraph agents, RAG pipelines, REST APIs and AI infrastructure.",
+    "researchInterests": [
+      "Natural Language Processing",
+      "Transformer architectures",
+      "Text classification",
+      "Emotion & cyberbullying detection"
+    ],
+    "academic": "B.Eng. in Computer Science, BUBT (expected January 2027)",
+    "specialization": "LLMs, Agentic AI, RAG, Multimodal AI, Computer Vision",
+    "interests": [
+      "Agentic AI",
+      "Applied AI research",
+      "Full-stack AI systems",
+      "Robotics"
+    ]
+  },
+  "availability": {
+    "enabled": false,
+    "text": ""
+  },
+  "specializations": [
+    "Agentic AI",
+    "LLM Engineering & RAG",
+    "NLP & Multimodal AI",
+    "Full-Stack AI Systems"
+  ],
+  "labels": [
+    "Agentic AI",
+    "LLMs",
+    "RAG",
+    "NLP"
+  ]
+}

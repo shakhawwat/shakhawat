@@ -1,0 +1,227 @@
+[
+ {
+  "id": "bostrobilash",
+  "title": "Bostrobilash",
+  "category": "Full-Stack Development",
+  "subtitle": "E-commerce & Full-Stack Engineering",
+  "description": "Full-stack e-commerce platform featuring product management, inventory, order management and an administrative dashboard.",
+  "image": "images/projects/bostrobilash.webp",
+  "technologies": [
+   "React",
+   "Node.js",
+   "Express.js",
+   "MongoDB"
+  ],
+  "status": "",
+  "links": {
+   "github": "https://github.com/shakhawwat/bostrobilash",
+   "live": "https://bostrobilash.online",
+   "docs": ""
+  },
+  "featured": true,
+  "published": true,
+  "order": 1,
+  "details": {
+   "overview": "",
+   "problem": "",
+   "solution": "",
+   "features": [],
+   "architecture": "",
+   "screenshots": [],
+   "results": []
+  }
+ },
+ {
+  "id": "crm-erp",
+  "title": "Full-Stack CRM ERP",
+  "category": "Enterprise Software",
+  "subtitle": "Enterprise Software",
+  "description": "Customer relationship management and enterprise business operations platform supporting customer management and workflow automation.",
+  "image": "images/projects/crm-erp.webp",
+  "technologies": [],
+  "status": "",
+  "links": {
+   "github": "https://github.com/shakhawwat/fullstack-crm-erp",
+   "live": "",
+   "liveLinks": [
+    {
+     "label": "CRM Live",
+     "url": "https://crm.mslitontraders.com/"
+    },
+    {
+     "label": "ERP Live",
+     "url": "https://erp.mslitontraders.com/"
+    }
+   ],
+   "docs": ""
+  },
+  "featured": true,
+  "published": true,
+  "order": 2,
+  "details": {}
+ },
+ {
+  "id": "techyhr",
+  "title": "TechyHR One",
+  "category": "Agentic AI",
+  "subtitle": "Agentic AI & Enterprise Software",
+  "description": "AI-powered human resource management and automated customer support platform with REST API integration, database management and administrative capabilities.",
+  "image": "images/projects/techyhr.webp",
+  "technologies": [],
+  "status": "",
+  "links": {
+   "github": "https://github.com/shakhawwat/TechyHR-One",
+   "live": "",
+   "docs": ""
+  },
+  "featured": true,
+  "published": true,
+  "order": 3,
+  "details": {}
+ },
+ {
+  "id": "techybiz",
+  "title": "techyBiz",
+  "category": "Enterprise Software",
+  "subtitle": "Business Management",
+  "description": "Business management platform supporting accounting, POS, inventory and invoicing.",
+  "image": "images/projects/techybiz.webp",
+  "technologies": [],
+  "status": "",
+  "links": {
+   "github": "https://github.com/shakhawwat/techyBiz",
+   "live": "",
+   "docs": ""
+  },
+  "featured": false,
+  "published": true,
+  "order": 4,
+  "details": {}
+ },
+ {
+  "id": "techtally",
+  "title": "techTally",
+  "category": "Mobile Applications",
+  "subtitle": "Mobile Application",
+  "description": "Offline-first digital accounting application.",
+  "image": "images/projects/techtally.webp",
+  "technologies": [
+   "Flutter",
+   "Node.js",
+   "MongoDB"
+  ],
+  "status": "",
+  "links": {
+   "github": "https://github.com/shakhawwat/techyTally",
+   "live": "",
+   "docs": ""
+  },
+  "featured": false,
+  "published": true,
+  "order": 5,
+  "details": {}
+ },
+ {
+  "id": "techyfellow",
+  "title": "Techy Fellow Limited",
+  "category": "Full-Stack Development",
+  "subtitle": "Corporate Website",
+  "description": "Corporate technology website representing software engineering, artificial intelligence, robotics and IoT services.",
+  "image": "images/projects/techyfellow.webp",
+  "technologies": [],
+  "status": "",
+  "links": {
+   "github": "https://github.com/shakhawwat/techyfelloww",
+   "live": "https://techyfellow.com/",
+   "docs": ""
+  },
+  "featured": false,
+  "published": true,
+  "order": 6,
+  "details": {}
+ },
+ {
+  "id": "docuintel",
+  "title": "DocuIntel",
+  "category": "Agentic AI",
+  "description": "",
+  "image": "",
+  "technologies": [],
+  "status": "",
+  "links": {},
+  "featured": false,
+  "published": false,
+  "order": 7,
+  "details": {}
+ },
+ {
+  "id": "tokenshield",
+  "title": "TokenShield",
+  "category": "AI & Machine Learning",
+  "description": "",
+  "image": "",
+  "technologies": [],
+  "status": "",
+  "links": {},
+  "featured": false,
+  "published": false,
+  "order": 8,
+  "details": {}
+ },
+ {
+  "id": "field-service",
+  "title": "AI Field Service Workforce",
+  "category": "Agentic AI",
+  "description": "",
+  "image": "",
+  "technologies": [],
+  "status": "",
+  "links": {},
+  "featured": false,
+  "published": false,
+  "order": 9,
+  "details": {}
+ },
+ {
+  "id": "virtual-office",
+  "title": "Virtual AI Office",
+  "category": "Agentic AI",
+  "description": "",
+  "image": "",
+  "technologies": [],
+  "status": "",
+  "links": {},
+  "featured": false,
+  "published": false,
+  "order": 10,
+  "details": {}
+ },
+ {
+  "id": "ziglee",
+  "title": "Ziglee AI Wellness Robot",
+  "category": "Robotics & IoT",
+  "description": "",
+  "image": "",
+  "technologies": [],
+  "status": "",
+  "links": {},
+  "featured": false,
+  "published": false,
+  "order": 11,
+  "details": {}
+ },
+ {
+  "id": "keyring",
+  "title": "Smart Key Ring Tracker",
+  "category": "Robotics & IoT",
+  "description": "",
+  "image": "",
+  "technologies": [],
+  "status": "",
+  "links": {},
+  "featured": false,
+  "published": false,
+  "order": 12,
+  "details": {}
+ }
+]

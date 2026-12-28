@@ -1,0 +1,182 @@
+[
+ {
+  "id": "languages",
+  "title": "Languages",
+  "order": 1,
+  "items": [
+   "Python",
+   "TypeScript",
+   "JavaScript",
+   "SQL",
+   "C++",
+   "Java"
+  ],
+  "icons": {
+   "Python": "images/technologies/python.svg",
+   "TypeScript": "images/technologies/typescript.svg",
+   "JavaScript": "images/technologies/javascript.svg",
+   "C++": "images/technologies/cplusplus.svg",
+   "Java": "images/technologies/openjdk.svg"
+  },
+  "glyphs": {
+   "SQL": "Database"
+  },
+  "colors": {
+   "Python": "#3776AB",
+   "TypeScript": "#3178C6",
+   "JavaScript": "#F7DF1E",
+   "C++": "#00599C",
+   "Java": "#000000"
+  }
+ },
+ {
+  "id": "ai",
+  "title": "AI/ML & LLMs",
+  "order": 2,
+  "items": [
+   "PyTorch",
+   "TensorFlow",
+   "Transformers",
+   "RAG",
+   "Embeddings",
+   "Vector Search",
+   "LangChain",
+   "LangGraph",
+   "Ollama",
+   "NLP",
+   "Computer Vision",
+   "Multimodal AI"
+  ],
+  "icons": {
+   "PyTorch": "images/technologies/pytorch.svg",
+   "TensorFlow": "images/technologies/tensorflow.svg",
+   "Transformers": "images/technologies/huggingface.svg",
+   "LangChain": "images/technologies/langchain.svg",
+   "LangGraph": "images/technologies/langgraph.svg",
+   "Ollama": "images/technologies/ollama.svg"
+  },
+  "glyphs": {
+   "RAG": "DatabaseZap",
+   "Embeddings": "Binary",
+   "Vector Search": "Search",
+   "NLP": "MessageSquareText",
+   "Computer Vision": "ScanEye",
+   "Multimodal AI": "Layers"
+  },
+  "colors": {
+   "PyTorch": "#EE4C2C",
+   "TensorFlow": "#FF6F00",
+   "Transformers": "#FFD21E",
+   "LangChain": "#7FC8FF",
+   "LangGraph": "#7FC8FF",
+   "Ollama": "#000000"
+  }
+ },
+ {
+  "id": "backend",
+  "title": "Backend & Data",
+  "order": 3,
+  "items": [
+   "FastAPI",
+   "NestJS",
+   "REST APIs",
+   "SQLAlchemy",
+   "Prisma",
+   "MongoDB",
+   "PostgreSQL",
+   "pgvector",
+   "Redis",
+   "Alembic"
+  ],
+  "icons": {
+   "FastAPI": "images/technologies/fastapi.svg",
+   "NestJS": "images/technologies/nestjs.svg",
+   "SQLAlchemy": "images/technologies/sqlalchemy.svg",
+   "Prisma": "images/technologies/prisma.svg",
+   "MongoDB": "images/technologies/mongodb.svg",
+   "PostgreSQL": "images/technologies/postgresql.svg",
+   "Redis": "images/technologies/redis.svg"
+  },
+  "glyphs": {
+   "REST APIs": "Webhook",
+   "pgvector": "Boxes",
+   "Alembic": "GitMerge"
+  },
+  "colors": {
+   "FastAPI": "#009688",
+   "NestJS": "#E0234E",
+   "SQLAlchemy": "#D71F00",
+   "Prisma": "#2D3748",
+   "MongoDB": "#47A248",
+   "PostgreSQL": "#4169E1",
+   "Redis": "#FF4438"
+  }
+ },
+ {
+  "id": "frontend",
+  "title": "Frontend & Infrastructure",
+  "order": 4,
+  "items": [
+   "Next.js",
+   "React",
+   "Tailwind CSS",
+   "Docker",
+   "Nginx",
+   "Cloudflare",
+   "Linux",
+   "Git",
+   "GitHub"
+  ],
+  "icons": {
+   "Next.js": "images/technologies/nextdotjs.svg",
+   "React": "images/technologies/react.svg",
+   "Tailwind CSS": "images/technologies/tailwindcss.svg",
+   "Docker": "images/technologies/docker.svg",
+   "Nginx": "images/technologies/nginx.svg",
+   "Cloudflare": "images/technologies/cloudflare.svg",
+   "Linux": "images/technologies/linux.svg",
+   "Git": "images/technologies/git.svg",
+   "GitHub": "images/technologies/github.svg"
+  },
+  "glyphs": {},
+  "colors": {
+   "Next.js": "#000000",
+   "React": "#61DAFB",
+   "Tailwind CSS": "#06B6D4",
+   "Docker": "#6172FF",
+   "Nginx": "#009639",
+   "Cloudflare": "#F38020",
+   "Linux": "#FCC624",
+   "Git": "#F03C2E",
+   "GitHub": "#181717"
+  }
+ },
+ {
+  "id": "integrations",
+  "title": "Integrations",
+  "order": 5,
+  "items": [
+   "Shopify",
+   "Firebase",
+   "Meta APIs",
+   "Pathao",
+   "Payment Integration (SSLCommerz)",
+   "Third-party REST APIs"
+  ],
+  "icons": {
+   "Shopify": "images/technologies/shopify.svg",
+   "Firebase": "images/technologies/firebase.svg",
+   "Meta APIs": "images/technologies/meta.svg"
+  },
+  "glyphs": {
+   "Pathao": "Truck",
+   "Payment Integration (SSLCommerz)": "CreditCard",
+   "Third-party REST APIs": "Plug"
+  },
+  "colors": {
+   "Shopify": "#7AB55C",
+   "Firebase": "#DD2C00",
+   "Meta APIs": "#0467DF"
+  }
+ }
+]

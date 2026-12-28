@@ -1,0 +1,10 @@
+[
+ {"id":"wice-gold","title":"Gold Medal","competition":"WICE","type":"gold","date":"","certificate":"","photos":[],"published":true,"order":1},
+ {"id":"isif-gold","title":"Gold Medal","competition":"ISIF","type":"gold","date":"","certificate":"","photos":[],"published":true,"order":2},
+ {"id":"isif-bronze","title":"Bronze Medal","competition":"ISIF","type":"bronze","date":"","certificate":"","photos":[],"published":true,"order":3},
+ {"id":"iysa","title":"International Special Award","competition":"IYSA","type":"special","date":"","certificate":"","photos":[],"published":true,"order":4},
+ {"id":"becithcon","title":"Champion","competition":"IEEE BECITHCON","type":"champion","date":"","certificate":"","photos":[],"published":true,"order":5},
+ {"id":"arc2","title":"Champion","competition":"AUST Rover Challenge ARC 2.0","type":"champion","date":"","certificate":"","photos":[],"published":true,"order":6},
+ {"id":"bubt-brain","title":"Champion","competition":"BUBT Brainstorming Week","type":"champion","date":"","certificate":"","photos":[],"published":true,"order":7},
+ {"id":"robotech","title":"2nd Runner-up","competition":"5th International Robo Tech Olympiad","type":"runnerup","date":"","certificate":"","photos":[],"published":true,"order":8}
+]

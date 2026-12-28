@@ -1,0 +1,5 @@
+[
+ {"id":"transnet","title":"TransNet: Deep Attentional Hybrid Transformer for Arabic Posts Classification","journal":"IEEE Access","year":2024,"doi":"10.1109/ACCESS.2024.3441323","url":"https://doi.org/10.1109/ACCESS.2024.3441323","category":"Natural Language Processing","abstract":"","authors":[],"published":true},
+ {"id":"emonet","title":"EmoNet: Deep Attentional Recurrent CNN for X (Formerly Twitter) Emotion Classification","journal":"IEEE Access","year":2025,"doi":"10.1109/ACCESS.2025.3545863","url":"https://doi.org/10.1109/ACCESS.2025.3545863","category":"Natural Language Processing","abstract":"","authors":[],"published":true},
+ {"id":"cyberbullying","title":"Fusing Transformer-XL with Bi-Directional Recurrent Networks for Cyberbullying Detection","journal":"PeerJ Computer Science","year":2025,"doi":"10.7717/peerj-cs.2940","url":"https://doi.org/10.7717/peerj-cs.2940","category":"Natural Language Processing","abstract":"","authors":[],"published":true}
+]
