@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "supgent",
+    "company": "SupGent",
+    "logo": "",
+    "designation": "AI Engineer",
+    "type": "Full-time",
+    "start": "February 2026",
+    "end": "",
+    "location": "Mirpur, Dhaka, Bangladesh · Hybrid",
+    "responsibilities": [
+      "Build agentic customer-support workflows with LangGraph and LangChain for intent routing, knowledge retrieval and automated resolution.",
+      "Develop Retrieval-Augmented Generation pipelines using PostgreSQL and pgvector so AI responses are grounded in company knowledge.",
+      "Design human-in-the-loop approval and escalation flows that provide human agents with conversation context, summaries and suggested next steps.",
+      "Build FastAPI backend services, Redis infrastructure and integrations with LLM APIs.",
+      "Evaluate AI workflows for response quality, latency, safety and reliability before release."
+    ],
+    "achievements": [],
+    "technologies": [
+      "Python",
+      "LangGraph",
+      "LangChain",
+      "RAG",
+      "FastAPI",
+      "PostgreSQL",
+      "pgvector",
+      "Redis",
+      "LLM APIs",
+      "Docker"
+    ],
+    "website": "https://www.linkedin.com/company/143427896/",
+    "published": true,
+    "order": 1
+  }
+]
